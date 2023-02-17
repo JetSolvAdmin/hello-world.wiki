@@ -14,7 +14,7 @@ OK, let's try another one
 
 ``` mermaid
 classDiagram
-  Fund -- Investor
+  Fund *-- Investor: has
 ```
 
 ``` mermaid
