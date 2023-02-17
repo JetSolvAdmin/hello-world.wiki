@@ -16,3 +16,41 @@ OK, let's try another one
 classDiagram
   Fund -- Investor
 ```
+
+``` mermaid
+classDiagram 
+  Title -- Genre
+  Title *-- Season
+  Title *-- Review
+  Title o-- Actor
+
+  TV Show --|> Title
+  Short --|> Title
+  Film --|> Title
+
+  Season *-- Review
+  Season *-- Episode
+
+  Episode *-- Review
+```
+
+``` mermaid
+classDiagram 
+  Title -- Genre: is associated with
+  Title *-- Season: has
+  Title *-- Review: has
+  Title o-- Actor: features
+
+  TV Show --|> Title: implements
+  Short --|> Title: implements
+  Film --|> Title: implements
+
+  Viewer --> Title: watches
+
+  Season *-- Review: has
+  Season *-- Episode: contains
+
+  Episode *-- Review: has
+
+```
+
