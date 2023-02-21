@@ -56,11 +56,16 @@ classDiagram
 
 ``` mermaid
 ---
-title:Streamy Domain Model
+title: Streamy Domain Model
 ---
 classDiagram 
+  
+  
   Title "1..*" -- "1..*" Genre: is associated with
+  %% Added to improve readability
+  Title: \n\n
   Title "1" *-- "0..*" Season: has
+  link Title "http://www.example.com" _blank
   Title "1" *-- "0..*" Review: has
   Title "0..*" o-- "1..*" Actor: features
 
