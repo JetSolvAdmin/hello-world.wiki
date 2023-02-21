@@ -55,6 +55,9 @@ classDiagram
 ```
 
 ``` mermaid
+---
+title:Streamy Domain Model
+---
 classDiagram 
   Title "1..*" -- "1..*" Genre: is associated with
   Title "1" *-- "0..*" Season: has
