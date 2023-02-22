@@ -30,6 +30,7 @@ sequenceDiagram
 title: User Sign Up flow
 ---
 sequenceDiagram
+autonumber
   actor Browser
   participant SUS as Sign Up Service
   participant US as User Service
