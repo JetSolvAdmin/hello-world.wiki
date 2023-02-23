@@ -2,6 +2,9 @@
 
 ``` mermaid
 
+---
+title:"Listing Service C4 Model: System Context"
+---
 flowchart TD
 
   User["Premium Member\n[Person]\n\nA user of the website who has\n purchased a subscription"]
@@ -20,4 +23,13 @@ flowchart TD
   LS -- "Retrieves from and submits reviews to" --> RS
   LS -- "Searched for titles using" --> SS
 
+  classDef focusSystem
+fill:#1168bd,stroke:#0b4884,color:#ffffff
+  classDef supportingSystem
+fill:#666,stroke:#0b4884,color:#ffffff
+  classDef person fill:#08427b,stroke:#052e56,color#ffffff
+
+  class User person
+  class LS focusSystem
+  class TS,RS,SS supportingSystem
 ```
