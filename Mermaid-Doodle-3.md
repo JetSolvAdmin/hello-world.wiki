@@ -25,7 +25,7 @@ flowchart TD
 
   classDef focusSystem fill:#1168bd,stroke:#0b4884,color:#ffffff
   classDef supportingSystem fill:#666,stroke:#0b4884,color:#ffffff
-  classDef person fill:#08427b,stroke:#052e56,color#ffffff
+  classDef person fill:#08427b,stroke:#052e56,color:#ffffff
 
   class User person
   class LS focusSystem
