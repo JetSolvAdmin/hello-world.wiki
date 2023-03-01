@@ -24,7 +24,7 @@ flowchart TD
 User["Premium Member\n[Person]\n\nA user of the website who has\npurchased a subscription"]
 WA["Web Application\n[.NET Core MVC Application]\n\nAllows members to view and review titles\nfrom a web browser. Also exposes\nan API for the mobile app."]
 MA["Mobile Application\n[Xamarin Application]\n\nAllows members to vie and review\ntitles from their mobile devices"]
-R["In-Memory Cache \n [Redis] \n\n Titles and their reviews \n are cached"]
+R[("In-Memory Cache \n [Redis] \n\n Titles and their reviews \n are cached")]
 
 User -- "Views titles, searches titles\nand reviews titles using\n[HTTPS]" --> WA
 User -- "Views titles, searches titles \n and reviews titles using \n [HTTPS]" --> MA
