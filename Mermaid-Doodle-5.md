@@ -69,7 +69,7 @@ subgraph listing-service [Listing Service]
   WA -- "Reads and writed to \n[Redis Serialization Protocol]" --> R
 end
 
-WA -- "Publishes messages to\n[Binary over TCP]" ---> K
+WA -. "Publishes messages to\n[Binary over TCP]" ..-> K
 WA -- "Makes API calls to \n [HTTPS]" ---> TS
 WA -- "Makes API calls to \n [HTTPS]" ---> RS
 WA -- "Makes API calls to \n [HTTPS]" ---> SS
