@@ -43,6 +43,9 @@ subgraph listing-service[Listing Service]
   SCont ---> SComp
 end
 
+TComp ---> TS
+TComp ---> R
+
 RComp ---> R
 RComp ---> K
 RComp ---> RS
