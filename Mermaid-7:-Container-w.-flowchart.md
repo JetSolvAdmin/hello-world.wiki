@@ -1,0 +1,24 @@
+``` mermaid
+
+---
+title: "Listing Service C4 Model: Component Diagram"
+---
+flowchart TD
+
+classDef container fill:#1168bd,stroke:#0b4884,color#fff
+classDef externalSystem fill:#666,stroke:#0b4884,color#fff
+classDef component fill:#85bbf0,stroke:#5d82a8,color:#000
+
+Browser["Browser \n[Web Browser] \n\nUsed by a user to browse \nthe website"]
+MA["Application \n[Xamarin Application] \n\nAllows members to view and review \ntitles from their mobile devices"]
+R["In-Memory Cache \n[Redis] \n\nTitles and their reviews \nare cached"]
+K["Message Broker \n[Kafka] \n\nImportant domain events \nare published to Kafka"]
+TS["Title Service \n[Software System] \n\nProvides an API to retrieve \ntitle information"]
+RS["Review Service \n[Software System] \n\nProvides an API to retrieve \nand submit reviews"]
+SS["Search Service \n[Software System] \n\nProvides an API to search\nfor titles"]
+TCont["Title Controller \n[ASP.NET MVC Controller] \n\nAllows users to view details \nabout titles"]
+SCont["Search Controller \n[ASP.NET MVC Controller] \n\nAllows users to search \nfor titles"]
+
+
+
+```
