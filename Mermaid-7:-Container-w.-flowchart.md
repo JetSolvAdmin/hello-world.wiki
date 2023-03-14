@@ -59,5 +59,6 @@ class RComp,SComp,TComp,RCont,SCont,TCont component
 style listing-service fill:none, stroke:#ccc, stroke-width:2px, color:#fff, stroke-dasharray:5 5
 
 
-
 ```
+
+Components within the container are defined with a pale blue, to differentiate them from other components.
