@@ -51,7 +51,7 @@ SComp ---> SS
 
 class MA,R container
 class SS,RS,TS,K,Browser externalSystem
-class RComp,Scomp,TComp,RCont,SCont,TCont component
+class RComp,SComp,TComp,RCont,SCont,TCont component
 
 style listing-service fill:none, stroke:#ccc, stroke-width:2px, color:#fff, stroke-dasharray:5 5
 
