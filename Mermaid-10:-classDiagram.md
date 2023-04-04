@@ -94,3 +94,35 @@ classDiagram
     CreateUserService ..> Kafka: depends on
 
 ```
+
+``` mermaid
+
+classDiagram
+
+    class UserController {
+        <<Class>>
+        -ICreateUserService _createUserService
+        +UserController(ICreateUserService createUserService)
+        +Create(string email, string username) User
+    }
+
+    class ICreateUserService {
+        <<Interface>>
+        +Call(CreateUserRequest createUserRequest) User
+    }
+
+    class CreateUserService {
+        <<Class>>
+        -UserMode _userModel
+        -SendWelcomeEmailService _sendWelcomeEmailService
+        -Kafka _kafka
+        +CreateUserService(UserModel um, SendWelcomeEmailService es, Kafka k)
+        +Call(CreateUserRequest createUserRequest) User
+        -CheckActiveUsers(List~User~ users) bool
+    }
+
+    UserController ..> ICreateUserService: depends on
+    CreateUserService ..|> ICreateUserService: implements
+
+
+```
