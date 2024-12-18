@@ -2,7 +2,7 @@
 
 flowchart TD
 
-User["Premium Member\n[Person]\n\nA user of the website who has\npurchased a subscription"]
+User["Premium Member \n [Person]\n\nA user of the website who has\npurchased a subscription"]
 WA["Web Application\n[.NET Core MVC Application]\n\nAllows members to view and review titles\nfrom a web browser. Also exposes\nan API for the mobile app."]
 MA["Mobile Application\n[Xamarin Application]\n\nAllows members to vie and review\ntitles from their mobile devices"]
 
